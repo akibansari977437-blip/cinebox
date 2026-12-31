@@ -1471,5 +1471,58 @@
     loadSheetData();
     // setTimeout(() => showAdOverlay(), 1200); // App Open Ad disabled
   </script>
+  <script>
+  (function() {
+    // 1. Custom Fullscreen CSS add karo
+    const style = document.createElement("style");
+    style.textContent = `
+      #playerWrap.css-full {
+        position: fixed !important; top: 50% !important; left: 50% !important;
+        width: 100vh !important; height: 100vw !important;
+        transform: translate(-50%, -50%) rotate(90deg) !important;
+        z-index: 9999 !important; background: #000 !important;
+        max-width: none !important; aspect-ratio: auto !important;
+      }
+      #playerWrap.css-full video, #playerWrap.css-full iframe {
+        width: 100% !important; height: 100% !important; object-fit: contain !important;
+      }
+      .custom-fs-btn {
+        position: absolute; top: 10px; right: 10px; z-index: 10000;
+        background: rgba(0,0,0,0.78); color: #fff; border: 1px solid rgba(255,255,255,0.4);
+        padding: 6px 12px; border-radius: 6px; font-size: 12px; font-weight: 700; cursor: pointer;
+      }
+    `;
+    document.head.appendChild(style);
+
+    // 2. Fullscreen toggle function
+    window.toggleFull = function() {
+      const wrap = document.getElementById("playerWrap");
+      const btn = document.getElementById("fsToggleBtn");
+      if (!wrap.classList.contains("css-full")) {
+        wrap.classList.add("css-full");
+        if (btn) btn.textContent = "✕ Exit";
+      } else {
+        wrap.classList.remove("css-full");
+        if (btn) btn.textContent = "⛶ Fullscreen";
+      }
+    };
+
+    // 3. Purane playMedia ko override karo
+    window.playMedia = function(url, isMainMovie) {
+      const playerWrap = document.getElementById("playerWrap");
+      const fsBtn = `<button class="custom-fs-btn" id="fsToggleBtn" onclick="toggleFull()">⛶ Fullscreen</button>`;
+      if (/\.(mp4|webm|ogg|m3u8)(\?|$)/i.test(url)) {
+        playerWrap.innerHTML = `<video src="${url}" controls autoplay playsinline webkit-playsinline controlsList="nodownload"></video>${fsBtn}`;
+      } else {
+        playerWrap.innerHTML = `<iframe src="${url}" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe>${fsBtn}`;
+      }
+      clearInterval(window.midrollTimer);
+      if (isMainMovie) {
+        window.midrollTimer = setInterval(() => showAdOverlay(), 15 * 60 * 1000);
+      }
+    };
+  })();
+</script>
+
 </body>
 </html>
