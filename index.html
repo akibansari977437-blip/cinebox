@@ -1511,7 +1511,7 @@
     window.playMedia = function(url, isMainMovie) {
       const playerWrap = document.getElementById("playerWrap");
       const fsBtn = `<button class="custom-fs-btn" id="fsToggleBtn" onclick="toggleFull()">⛶ Fullscreen</button>`;
-      if (/\.(mp4|webm|ogg|m3u8)(\?|$)/i.test(url)) {
+      if (/\.(mp4|webm|ogg|m3u8|mkv)(\?|$)/i.test(url)) {   
         playerWrap.innerHTML = `<video src="${url}" controls autoplay playsinline webkit-playsinline controlsList="nodownload"></video>${fsBtn}`;
       } else {
         playerWrap.innerHTML = `<iframe src="${url}" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe>${fsBtn}`;
