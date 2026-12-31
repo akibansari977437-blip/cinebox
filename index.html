@@ -320,5 +320,1156 @@
     }
 
     .comm-icon.ig {
-      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    }
 
+    .comm-text strong {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .comm-text span {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    /* Content Sections */
+    .main-content {
+      padding-bottom: 36px;
+    }
+
+    .row-section {
+      margin-top: 20px;
+    }
+
+    .row-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 14px 10px;
+    }
+
+    .row-header h2 {
+      font-size: 16.5px;
+      font-weight: 700;
+    }
+
+    .row-action {
+      font-size: 12.5px;
+      color: var(--accent);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .h-scroll {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding: 0 14px;
+      scrollbar-width: none;
+    }
+
+    .h-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .poster-card {
+      flex: 0 0 112px;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .poster-img-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--card);
+      border: 1px solid var(--border);
+    }
+
+    .poster-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .quality-tag {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      background: rgba(0, 0, 0, 0.78);
+      color: #fff;
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 2px 5px;
+      border-radius: 4px;
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+
+    .poster-title {
+      margin-top: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #e5e7eb;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* 3-Column Recommended / Filter Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      padding: 0 14px;
+    }
+
+    .grid-3 .poster-card {
+      flex: none;
+      width: 100%;
+    }
+
+    /* In-Feed Banner Ad */
+    .infeed-ad {
+      margin: 22px 14px 4px;
+      background: linear-gradient(135deg, #131c2e, #0d1321);
+      border: 1px solid rgba(0, 168, 232, 0.25);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .infeed-ad-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 12px 4px;
+    }
+
+    .ad-pill {
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: var(--accent);
+      color: #fff;
+      letter-spacing: 0.4px;
+    }
+
+    .infeed-ad-body {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 6px 12px 12px;
+    }
+
+    .infeed-ad-text strong {
+      display: block;
+      font-size: 14px;
+      color: #fff;
+    }
+
+    .infeed-ad-text span {
+      display: block;
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .infeed-ad-btn {
+      padding: 7px 12px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Movie Preview Modal */
+    .modal-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: var(--bg);
+      display: none;
+      flex-direction: column;
+      overflow-y: auto;
+    }
+
+    .modal-screen.active {
+      display: flex;
+    }
+
+    .preview-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      background: rgba(8, 10, 15, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: none;
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 6px 8px;
+      border-radius: 8px;
+    }
+
+    .back-btn:active {
+      background: rgba(255,255,255,0.1);
+    }
+
+    .player-wrap {
+      width: 100%;
+      background: #000;
+      aspect-ratio: 16 / 9;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .player-wrap video,
+    .player-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: #000;
+    }
+
+    .preview-poster {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .preview-body {
+      padding: 16px 14px 36px;
+    }
+
+    .preview-title {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .preview-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0 16px;
+    }
+
+    .preview-actions .btn {
+      flex: 1 1 auto;
+      min-width: 110px;
+    }
+
+    .preview-desc {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #cbd5e1;
+      margin-top: 8px;
+    }
+
+    /* Downloads / Saved Modal */
+    .library-tabs {
+      display: flex;
+      gap: 8px;
+      padding: 12px 14px 4px;
+    }
+
+    .lib-empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 40px 20px;
+      font-size: 13.5px;
+    }
+
+    /* Ad Overlay */
+    .ad-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 300;
+      background: rgba(5, 7, 12, 0.96);
+      display: none;
+      flex-direction: column;
+    }
+
+    .ad-overlay.active {
+      display: flex;
+    }
+
+    .ad-overlay-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      background: #0e121a;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .ad-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .ad-close-btn {
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: #1f2937;
+      color: #9ca3af;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: not-allowed;
+    }
+
+    .ad-close-btn.ready {
+      background: var(--red);
+      border-color: var(--red);
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .ad-frame {
+      flex: 1;
+      width: 100%;
+      border: none;
+      background: #fff;
+    }
+
+    /* Update Popup */
+    .update-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 250;
+      background: rgba(0, 0, 0, 0.78);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .update-backdrop.active {
+      display: flex;
+    }
+
+    .update-card {
+      width: 100%;
+      max-width: 340px;
+      background: var(--bg-elev);
+      border: 1px solid rgba(0, 168, 232, 0.35);
+      border-radius: 16px;
+      padding: 20px 18px;
+      text-align: center;
+    }
+
+    .update-card h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .update-card p {
+      font-size: 13px;
+      color: #cbd5e1;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+
+    .update-btns {
+      display: flex;
+      gap: 10px;
+    }
+
+    .update-btns .btn {
+      flex: 1;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(20, 26, 36, 0.96);
+      border: 1px solid rgba(255,255,255,0.16);
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      z-index: 400;
+      display: none;
+    }
+
+    .toast.show {
+      display: block;
+    }
+
+    .loading-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-top">
+      <div class="brand-logo" onclick="selectCategory('Home')">
+        <svg viewBox="0 0 180 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="CineBox">
+          <text x="2" y="29" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="-0.5">CineB</text>
+          <rect x="85" y="10" width="22" height="19" rx="5.5" stroke="#FFFFFF" stroke-width="3.6" fill="none"/>
+          <polygon points="93.5,15.5 93.5,23.5 100.5,19.5" fill="#FFFFFF"/>
+          <text x="110" y="29" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="-0.5">x</text>
+          <path d="M22 36 Q66 43 114 36" stroke="#00A8E8" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+        </svg>
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggleBtn" title="Search">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+        </button>
+        <button class="icon-btn" id="libraryBtn" title="Downloads & Saved">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        </button>
+        <button class="icon-btn" id="shareAppBtn" title="Share App">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-bar" id="searchBar">
+      <div class="search-input-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9aa4b2" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+        <input type="text" id="searchInput" placeholder="Search movies, series, live TV..." />
+        <button class="icon-btn" id="clearSearchBtn" style="width:28px;height:28px;">✕</button>
+      </div>
+    </div>
+
+    <div class="filter-pills" id="filterPills"></div>
+  </header>
+
+  <!-- Announcement Banner -->
+  <div class="announcement-bar" id="announcementBar">
+    <span id="announcementText"></span>
+    <button class="announcement-close" onclick="document.getElementById('announcementBar').classList.remove('show')">✕</button>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main-content" id="mainContent">
+    <div class="loading-state">Loading CineBox...</div>
+  </main>
+
+  <!-- Movie Preview / Player Screen -->
+  <div class="modal-screen" id="previewModal">
+    <div class="preview-header">
+      <button class="back-btn" id="previewBackBtn">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+        Back
+      </button>
+      <button class="icon-btn" id="previewSaveBtn" title="Save / Watch Later">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+      </button>
+    </div>
+
+    <div class="player-wrap" id="playerWrap">
+      <img id="previewPoster" class="preview-poster" src="" alt="" />
+    </div>
+
+    <div class="preview-body">
+      <div class="hero-meta" id="previewMeta"></div>
+      <h1 class="preview-title" id="previewTitle"></h1>
+
+      <div class="preview-actions">
+        <button class="btn btn-red" id="watchNowBtn">▶ Watch Movie</button>
+        <button class="btn btn-dark" id="downloadBtn">⬇ Download</button>
+        <button class="btn btn-dark" id="trailerBtn" style="display:none;">Trailer</button>
+      </div>
+
+      <p class="preview-desc" id="previewDesc"></p>
+    </div>
+  </div>
+
+  <!-- Downloads / Saved / History Screen -->
+  <div class="modal-screen" id="libraryModal">
+    <div class="preview-header">
+      <button class="back-btn" id="libraryBackBtn">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+        My Library
+      </button>
+    </div>
+    <div class="library-tabs">
+      <button class="pill active" data-lib="downloads" onclick="switchLibraryTab('downloads')">Downloads</button>
+      <button class="pill" data-lib="saved" onclick="switchLibraryTab('saved')">Saved</button>
+      <button class="pill" data-lib="history" onclick="switchLibraryTab('history')">History</button>
+    </div>
+    <div id="libraryContent" style="padding-top:12px;"></div>
+  </div>
+
+  <!-- In-App Ad Overlay -->
+  <div class="ad-overlay" id="adOverlay">
+    <div class="ad-overlay-top">
+      <span class="ad-label">Sponsored Ad</span>
+            <div style="display:flex;gap:8px;align-items:center;">
+        <a id="adOpenBtn" href="https://asiafilm.org/4/d9e55bc58aee75bbe495b9a585a3910d" target="_blank" rel="noopener" style="padding:7px 12px;border-radius:8px;background:#00a8e8;color:#fff;font-size:12px;font-weight:700;text-decoration:none;">Open Link ↗</a>
+        <button class="ad-close-btn" id="adCloseBtn" disabled>Close in 5s</button>
+      </div>
+    </div>
+    <iframe
+      id="adFrame"
+      class="ad-frame"
+      referrerpolicy="no-referrer-when-downgrade"
+      src="about:blank">
+    </iframe>
+  </div>
+
+  <!-- Update Available Popup -->
+  <div class="update-backdrop" id="updateModal">
+    <div class="update-card">
+      <h3>Update Available</h3>
+      <p id="updateMsg">A new version of CineBox is available! Update now for faster streaming and new features.</p>
+      <div class="update-btns">
+        <button class="btn btn-dark" onclick="document.getElementById('updateModal').classList.remove('active')">Later</button>
+        <a class="btn btn-red" id="updateNowBtn" href="#" target="_blank" rel="noopener">Update Now</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const SHEET_ID = "1nAP66n3O2XMNLYUowGtV2ICNC5Z2j9SaO2MKgLbJ8OI";
+    const SHEET_CSV_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv`;
+    const CURRENT_APP_VERSION = "1.0";
+    const ADSTERRA_SMARTLINK = "https://asiafilm.org/4/d9e55bc58aee75bbe495b9a585a3910d";
+    const AD_RESUME_GAP_MS = 2 * 60 * 1000;
+    const MIDROLL_INTERVAL_MS = 15 * 60 * 1000;
+    const FIXED_SECTIONS = ["Popular", "Hollywood", "Bollywood", "Series", "Live TV"];
+
+    let allItems = [];
+    let appConfig = {
+      latest_version: CURRENT_APP_VERSION,
+      update_link: "",
+      announcement: "",
+      telegram: "",
+      instagram: "",
+      share_link: ""
+    };
+    let activeCategory = "Home";
+    let currentMovie = null;
+    let activeLibTab = "downloads";
+    let adTimer = null;
+    let pendingAdCallback = null;
+    let isAdOpen = false;
+    let lastAdShownTime = 0;
+    let midrollTimer = null;
+    let lastHiddenTime = 0;
+
+    const KEY_SAVED = "cinebox_saved";
+    const KEY_HISTORY = "cinebox_history";
+    const KEY_DOWNLOADS = "cinebox_downloads";
+
+    function readStore(key) {
+      try { return JSON.parse(localStorage.getItem(key) || "[]"); }
+      catch { return []; }
+    }
+    function writeStore(key, arr) {
+      try { localStorage.setItem(key, JSON.stringify(arr)); }
+      catch {}
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2200);
+    }
+
+    function parseCSV(text) {
+      const rows = [];
+      let row = [], cell = "", inQuotes = false;
+      for (let i = 0; i < text.length; i++) {
+        const c = text[i], next = text[i + 1];
+        if (c === '"' && inQuotes && next === '"') { cell += '"'; i++; }
+        else if (c === '"') { inQuotes = !inQuotes; }
+        else if (c === ',' && !inQuotes) { row.push(cell.trim()); cell = ""; }
+        else if ((c === '\n' || c === '\r') && !inQuotes) {
+          if (c === '\r' && next === '\n') i++;
+          row.push(cell.trim());
+          if (row.some(v => v !== "")) rows.push(row);
+          row = []; cell = "";
+        } else { cell += c; }
+      }
+      if (cell.length || row.length) {
+        row.push(cell.trim());
+        if (row.some(v => v !== "")) rows.push(row);
+      }
+      return rows;
+    }
+
+    async function loadSheetData() {
+      try {
+        const res = await fetch(SHEET_CSV_URL, { cache: "no-store" });
+        const csv = await res.text();
+        const rows = parseCSV(csv);
+        if (rows.length < 2) throw new Error("Empty sheet");
+
+        const headers = rows[0].map(h => h.toLowerCase().trim());
+        const items = [];
+
+        for (let i = 1; i < rows.length; i++) {
+          const r = rows[i];
+          const obj = {};
+          headers.forEach((h, idx) => { obj[h] = (r[idx] || "").trim(); });
+
+          if (i === 1 || (!appConfig.telegram && obj.telegram)) {
+            if (obj.latest_version) appConfig.latest_version = obj.latest_version;
+            if (obj.update_link) appConfig.update_link = obj.update_link;
+            if (obj.announcement) appConfig.announcement = obj.announcement;
+            if (obj.telegram) appConfig.telegram = obj.telegram;
+            if (obj.instagram) appConfig.instagram = obj.instagram;
+            if (obj.share_link) appConfig.share_link = obj.share_link;
+          }
+
+          if (obj.title && obj.video_url) {
+            items.push({
+              id: obj.title.toLowerCase().replace(/[^a-z0-9]+/g, "-") + "-" + i,
+              title: obj.title,
+              poster: obj.poster || "https://via.placeholder.com/300x450/111827/ffffff?text=CineBox",
+              video_url: obj.video_url,
+              trailer_url: obj.trailer_url || "",
+              section: obj.section || "Popular",
+              rating: obj.rating || "",
+              year: obj.year || "",
+              duration: obj.duration || "",
+              quality: obj.quality || "HD",
+              language: obj.language || "",
+              genre: obj.genre || "",
+              description: obj.description || ""
+            });
+          }
+        }
+
+        allItems = items;
+        applyAppConfig();
+        renderFilterPills();
+        renderHome();
+      } catch (err) {
+        document.getElementById("mainContent").innerHTML = `
+          <div class="loading-state">
+            Could not load Google Sheet data.<br><br>
+            Make sure the Sheet is set to <b>Anyone with the link → Viewer</b>.
+          </div>`;
+      }
+    }
+
+    function applyAppConfig() {
+      if (appConfig.announcement) {
+        document.getElementById("announcementText").textContent = appConfig.announcement;
+        document.getElementById("announcementBar").classList.add("show");
+      }
+
+      if (appConfig.latest_version && appConfig.latest_version !== CURRENT_APP_VERSION) {
+        if (parseFloat(appConfig.latest_version) > parseFloat(CURRENT_APP_VERSION)) {
+          document.getElementById("updateNowBtn").href = appConfig.update_link || appConfig.telegram || "#";
+          document.getElementById("updateModal").classList.add("active");
+        }
+      }
+    }
+
+    function getOrderedSections() {
+      const present = new Set(allItems.map(x => x.section).filter(Boolean));
+      const ordered = [];
+      FIXED_SECTIONS.forEach(s => { if (present.has(s)) ordered.push(s); });
+      present.forEach(s => { if (!ordered.includes(s)) ordered.push(s); });
+      return ordered;
+    }
+
+    function renderFilterPills() {
+      const container = document.getElementById("filterPills");
+      const sections = ["Home", ...getOrderedSections()];
+      container.innerHTML = sections.map(sec => `
+        <button class="pill ${activeCategory === sec ? 'active' : ''}" onclick="selectCategory('${sec.replace(/'/g, "\\'")}')">${sec}</button>
+      `).join("");
+    }
+
+    function selectCategory(cat) {
+      activeCategory = cat;
+      renderFilterPills();
+      document.getElementById("searchInput").value = "";
+      if (cat === "Home") {
+        renderHome();
+      } else {
+        renderFilteredGrid(cat, allItems.filter(m => m.section === cat));
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function posterCardHTML(m) {
+      return `
+        <div class="poster-card" onclick="openPreview('${m.id}')">
+          <div class="poster-img-wrap">
+            <img src="${m.poster}" alt="${m.title.replace(/"/g, '&quot;')}" loading="lazy" />
+            ${m.quality ? `<span class="quality-tag">${m.quality}</span>` : ""}
+          </div>
+          <div class="poster-title">${m.title}</div>
+        </div>`;
+    }
+
+    function inFeedAdHTML() {
+      return `
+        <div class="infeed-ad" onclick="showAdOverlay()">
+          <div class="infeed-ad-top">
+            <span class="ad-pill">Ad</span>
+            <span style="font-size:11px;color:#9aa4b2;">Sponsored</span>
+          </div>
+          <div class="infeed-ad-body">
+            <div class="infeed-ad-text">
+              <strong>Trending Offers & Deals</strong>
+              <span>Tap to check out our sponsor</span>
+            </div>
+            <div class="infeed-ad-btn">OPEN</div>
+          </div>
+        </div>`;
+    }
+
+    function renderHome() {
+      const main = document.getElementById("mainContent");
+      if (!allItems.length) {
+        main.innerHTML = `<div class="loading-state">No movies found in Google Sheet.</div>`;
+        return;
+      }
+
+      const hero = allItems[0];
+      let html = `
+        <section class="hero-section">
+          <img class="hero-bg" src="${hero.poster}" alt="${hero.title}" />
+          <div class="hero-gradient"></div>
+          <div class="hero-content">
+            <div class="hero-meta">
+              ${hero.rating ? `<span class="badge rating">★ ${hero.rating}</span>` : ""}
+              ${hero.year ? `<span class="badge">${hero.year}</span>` : ""}
+              ${hero.duration ? `<span class="badge">${hero.duration}</span>` : ""}
+              ${hero.quality ? `<span class="badge">${hero.quality}</span>` : ""}
+              ${hero.language ? `<span class="badge">${hero.language}</span>` : ""}
+            </div>
+            <h1 class="hero-title">${hero.title}</h1>
+            <div class="hero-buttons">
+              <button class="btn btn-red" onclick="openPreview('${hero.id}', true)">▶ Watch Movie</button>
+              <button class="btn btn-dark" onclick="downloadToApp('${hero.id}')">⬇ Download</button>
+            </div>
+          </div>
+        </section>
+      `;
+
+      if (appConfig.telegram || appConfig.instagram) {
+        html += `
+          <section class="community-section">
+            <div class="section-eyebrow">Join Our Community</div>
+            <div class="community-grid">
+              ${appConfig.telegram ? `
+                <a class="community-card" href="${appConfig.telegram}" target="_blank" rel="noopener">
+                  <div class="comm-icon tg">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M9.04 15.32l-.39 5.49c.56 0 .8-.24 1.09-.53l2.62-2.5 5.43 3.97c.99.55 1.7.26 1.97-.92l3.57-16.73h.01c.31-1.46-.53-2.03-1.5-1.67L1.1 10.37c-1.43.55-1.41 1.35-.24 1.71l5.31 1.66L18.5 6.02c.58-.38 1.11-.17.67.21z"/></svg>
+                  </div>
+                  <div class="comm-text">
+                    <strong>Telegram Channel</strong>
+                    <span>Get Latest Movies</span>
+                  </div>
+                </a>` : ""}
+              ${appConfig.instagram ? `
+                <a class="community-card" href="${appConfig.instagram}" target="_blank" rel="noopener">
+                  <div class="comm-icon ig">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+                  </div>
+                  <div class="comm-text">
+                    <strong>Instagram</strong>
+                    <span>Follow Us</span>
+                  </div>
+                </a>` : ""}
+            </div>
+          </section>`;
+      }
+
+      const history = readStore(KEY_HISTORY);
+      if (history.length) {
+        html += `
+          <section class="row-section">
+            <div class="row-header">
+              <h2>Continue Watching</h2>
+              <span class="row-action" onclick="openLibrary('history')">See All</span>
+            </div>
+            <div class="h-scroll">${history.slice(0, 10).map(posterCardHTML).join("")}</div>
+          </section>`;
+      }
+
+      const saved = readStore(KEY_SAVED);
+      if (saved.length) {
+        html += `
+          <section class="row-section">
+            <div class="row-header">
+              <h2>Saved / Watch Later</h2>
+              <span class="row-action" onclick="openLibrary('saved')">See All</span>
+            </div>
+            <div class="h-scroll">${saved.slice(0, 10).map(posterCardHTML).join("")}</div>
+          </section>`;
+      }
+
+      const sections = getOrderedSections();
+      sections.forEach((sec, index) => {
+        const list = allItems.filter(m => m.section === sec);
+        if (!list.length) return;
+        html += `
+          <section class="row-section">
+            <div class="row-header">
+              <h2>${sec}</h2>
+              <span class="row-action" onclick="selectCategory('${sec.replace(/'/g, "\\'")}')">View All</span>
+            </div>
+            <div class="h-scroll">${list.map(posterCardHTML).join("")}</div>
+          </section>`;
+
+        if ((index + 1) % 2 === 0 || index === sections.length - 1) {
+          html += inFeedAdHTML();
+        }
+      });
+
+      html += `
+        <section class="row-section">
+          <div class="row-header">
+            <h2>Recommended</h2>
+          </div>
+          <div class="grid-3">${allItems.slice(0, 9).map(posterCardHTML).join("")}</div>
+        </section>`;
+
+      main.innerHTML = html;
+    }
+
+    function renderFilteredGrid(title, list) {
+      const main = document.getElementById("mainContent");
+      if (!list.length) {
+        main.innerHTML = `<div class="loading-state">No titles found for "${title}".</div>`;
+        return;
+      }
+      main.innerHTML = `
+        <section class="row-section">
+          <div class="row-header"><h2>${title}</h2></div>
+          <div class="grid-3">${list.map(posterCardHTML).join("")}</div>
+        </section>
+        ${inFeedAdHTML()}`;
+    }
+
+    function findMovieById(id) {
+      return allItems.find(m => m.id === id)
+        || readStore(KEY_SAVED).find(m => m.id === id)
+        || readStore(KEY_HISTORY).find(m => m.id === id)
+        || readStore(KEY_DOWNLOADS).find(m => m.id === id);
+    }
+
+    function openPreview(id, autoPlay = false) {
+      const m = findMovieById(id);
+      if (!m) return;
+      currentMovie = m;
+
+      document.getElementById("previewTitle").textContent = m.title;
+      document.getElementById("previewDesc").textContent = m.description || "Enjoy HD streaming on CineBox.";
+      document.getElementById("previewMeta").innerHTML = `
+        ${m.rating ? `<span class="badge rating">★ ${m.rating}</span>` : ""}
+        ${m.year ? `<span class="badge">${m.year}</span>` : ""}
+        ${m.duration ? `<span class="badge">${m.duration}</span>` : ""}
+        ${m.quality ? `<span class="badge">${m.quality}</span>` : ""}
+        ${m.language ? `<span class="badge">${m.language}</span>` : ""}
+        ${m.genre ? `<span class="badge">${m.genre}</span>` : ""}
+      `;
+
+      const playerWrap = document.getElementById("playerWrap");
+      playerWrap.innerHTML = `<img id="previewPoster" class="preview-poster" src="${m.poster}" alt="${m.title}" />`;
+
+      const tBtn = document.getElementById("trailerBtn");
+      if (m.trailer_url) {
+        tBtn.style.display = "inline-flex";
+        tBtn.onclick = () => playMedia(m.trailer_url, false);
+      } else {
+        tBtn.style.display = "none";
+      }
+
+      document.getElementById("watchNowBtn").onclick = () => {
+        saveToHistory(m);
+        showAdOverlay(() => playMedia(m.video_url, true));
+      };
+
+      document.getElementById("downloadBtn").onclick = () => downloadToApp(m.id);
+      updateSaveIcon();
+
+      document.getElementById("previewModal").classList.add("active");
+      document.body.classList.add("no-scroll");
+      history.pushState({ modal: "preview" }, "");
+
+      if (autoPlay) {
+        saveToHistory(m);
+        showAdOverlay(() => playMedia(m.video_url, true));
+      }
+    }
+
+    function playMedia(url, isMainMovie) {
+      const playerWrap = document.getElementById("playerWrap");
+      if (/\.(mp4|webm|ogg|m3u8)(\?|$)/i.test(url)) {
+        playerWrap.innerHTML = `<video src="${url}" controls autoplay playsinline controlsList="nodownload"></video>`;
+      } else {
+        playerWrap.innerHTML = `<iframe src="${url}" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe>`;
+      }
+
+      clearInterval(midrollTimer);
+      if (isMainMovie) {
+        midrollTimer = setInterval(() => {
+          showAdOverlay();
+        }, MIDROLL_INTERVAL_MS);
+      }
+    }
+
+    function closePreview(fromPop = false) {
+      clearInterval(midrollTimer);
+      document.getElementById("playerWrap").innerHTML = "";
+      document.getElementById("previewModal").classList.remove("active");
+      document.body.classList.remove("no-scroll");
+      if (!fromPop && history.state && history.state.modal === "preview") {
+        history.back();
+      }
+    }
+
+    function saveToHistory(m) {
+      let arr = readStore(KEY_HISTORY).filter(x => x.id !== m.id);
+      arr.unshift(m);
+      if (arr.length > 30) arr = arr.slice(0, 30);
+      writeStore(KEY_HISTORY, arr);
+    }
+
+    function toggleSaveCurrent() {
+      if (!currentMovie) return;
+      let arr = readStore(KEY_SAVED);
+      const exists = arr.some(x => x.id === currentMovie.id);
+      if (exists) {
+        arr = arr.filter(x => x.id !== currentMovie.id);
+        showToast("Removed from Saved");
+      } else {
+        arr.unshift(currentMovie);
+        showToast("Saved to Watch Later");
+      }
+      writeStore(KEY_SAVED, arr);
+      updateSaveIcon();
+    }
+
+    function updateSaveIcon() {
+      if (!currentMovie) return;
+      const saved = readStore(KEY_SAVED).some(x => x.id === currentMovie.id);
+      const btn = document.getElementById("previewSaveBtn");
+      btn.style.color = saved ? "#00a8e8" : "#f5f7fa";
+      btn.querySelector("path").setAttribute("fill", saved ? "#00a8e8" : "none");
+    }
+
+    function downloadToApp(id) {
+      const m = findMovieById(id);
+      if (!m) return;
+      let arr = readStore(KEY_DOWNLOADS);
+      if (arr.some(x => x.id === m.id)) {
+        showToast("Already in App Downloads");
+        return;
+      }
+      arr.unshift(m);
+      writeStore(KEY_DOWNLOADS, arr);
+      showToast("Added to CineBox Downloads");
+    }
+
+    function openLibrary(tab = "downloads") {
+      activeLibTab = tab;
+      document.getElementById("libraryModal").classList.add("active");
+      document.body.classList.add("no-scroll");
+      switchLibraryTab(tab);
+      history.pushState({ modal: "library" }, "");
+    }
+
+    function closeLibrary(fromPop = false) {
+      document.getElementById("libraryModal").classList.remove("active");
+      document.body.classList.remove("no-scroll");
+      if (!fromPop && history.state && history.state.modal === "library") {
+        history.back();
+      }
+    }
+
+    function switchLibraryTab(tab) {
+      activeLibTab = tab;
+      document.querySelectorAll("#libraryModal .pill").forEach(p => {
+        p.classList.toggle("active", p.dataset.lib === tab);
+      });
+      const map = { downloads: KEY_DOWNLOADS, saved: KEY_SAVED, history: KEY_HISTORY };
+      const list = readStore(map[tab]);
+      const box = document.getElementById("libraryContent");
+      if (!list.length) {
+        box.innerHTML = `<div class="lib-empty">No items in ${tab} yet.</div>`;
+        return;
+      }
+      box.innerHTML = `<div class="grid-3">${list.map(posterCardHTML).join("")}</div>`;
+    }
+
+    function showAdOverlay(onCloseCallback = null) {
+      if (!ADSTERRA_SMARTLINK) return;
+      if (isAdOpen) return;
+      isAdOpen = true;
+      lastAdShownTime = Date.now();
+      pendingAdCallback = (typeof onCloseCallback === 'function') ? onCloseCallback : null;
+
+      const overlay = document.getElementById("adOverlay");
+      const frame = document.getElementById("adFrame");
+      const btn = document.getElementById("adCloseBtn");
+      const openBtn = document.getElementById("adOpenBtn");
+
+      if (openBtn) openBtn.href = ADSTERRA_SMARTLINK;
+      frame.src = ADSTERRA_SMARTLINK;
+      overlay.classList.add("active");
+            document.body.classList.add("no-scroll");
+
+      let sec = 5;
+      btn.disabled = true;
+      btn.classList.remove("ready");
+      btn.textContent = `Close in ${sec}s`;
+
+      clearInterval(adTimer);
+      adTimer = setInterval(() => {
+        sec--;
+        if (sec <= 0) {
+          clearInterval(adTimer);
+          btn.disabled = false;
+          btn.classList.add("ready");
+          btn.textContent = "✕ Close Ad";
+        } else {
+          btn.textContent = `Close in ${sec}s`;
+        }
+      }, 1000);
+    }
+
+    function closeAdOverlay(fromPop = false) {
+      const btn = document.getElementById("adCloseBtn");
+      if (btn.disabled && !fromPop) return;
+      clearInterval(adTimer);
+      document.getElementById("adFrame").src = "about:blank";
+      document.getElementById("adOverlay").classList.remove("active");
+      isAdOpen = false;
+      if (!document.getElementById("previewModal").classList.contains("active") &&
+          !document.getElementById("libraryModal").classList.contains("active")) {
+        document.body.classList.remove("no-scroll");
+      }
+      if (pendingAdCallback) {
+        const cb = pendingAdCallback;
+        pendingAdCallback = null;
+        cb();
+      }
+    }
+
+    window.addEventListener("popstate", () => {
+      if (document.fullscreenElement) {
+        document.exitFullscreen().catch(() => {});
+        return;
+      }
+      if (document.getElementById("adOverlay").classList.contains("active")) {
+        closeAdOverlay(true);
+        return;
+      }
+      if (document.getElementById("previewModal").classList.contains("active")) {
+        closePreview(true);
+        return;
+      }
+      if (document.getElementById("libraryModal").classList.contains("active")) {
+        closeLibrary(true);
+        return;
+      }
+    });
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        lastHiddenTime = Date.now();
+      }
+    });
+
+    document.getElementById("previewBackBtn").onclick = () => closePreview(false);
+    document.getElementById("libraryBackBtn").onclick = () => closeLibrary(false);
+    document.getElementById("previewSaveBtn").onclick = toggleSaveCurrent;
+    document.getElementById("libraryBtn").onclick = () => openLibrary("downloads");
+    document.getElementById("adCloseBtn").onclick = () => closeAdOverlay(false);
+
+    document.getElementById("searchToggleBtn").onclick = () => {
+      const bar = document.getElementById("searchBar");
+      bar.classList.toggle("active");
+      if (bar.classList.contains("active")) document.getElementById("searchInput").focus();
+    };
+
+    document.getElementById("clearSearchBtn").onclick = () => {
+      document.getElementById("searchInput").value = "";
+      document.getElementById("searchBar").classList.remove("active");
+      selectCategory(activeCategory);
+    };
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      if (!q) {
+        if (activeCategory === "Home") renderHome();
+        else renderFilteredGrid(activeCategory, allItems.filter(m => m.section === activeCategory));
+        return;
+      }
+      const res = allItems.filter(m =>
+        m.title.toLowerCase().includes(q) ||
+        m.genre.toLowerCase().includes(q) ||
+        m.section.toLowerCase().includes(q)
+      );
+      renderFilteredGrid(`Search: ${e.target.value}`, res);
+    });
+
+    document.getElementById("shareAppBtn").onclick = async () => {
+      const link = appConfig.share_link || appConfig.telegram || window.location.href;
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: "CineBox",
+            text: "Watch Hollywood, Bollywood, Web Series & Live TV on CineBox!",
+            url: link
+          });
+          return;
+        } catch {}
+      }
+      try {
+        await navigator.clipboard.writeText(link);
+        showToast("Share link copied!");
+      } catch {
+        showToast(link);
+      }
+    };
+
+    loadSheetData();
+    // setTimeout(() => showAdOverlay(), 1200); // App Open Ad disabled
+  </script>
+</body>
+</html>
