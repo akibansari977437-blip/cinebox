@@ -1509,7 +1509,7 @@
 
     // 3. Purane playMedia ko override karo
     window.playMedia = function(url, isMainMovie) {
-  window.location.href = "cinebox://play?url=" + url;
+  window.AppInventor.setWebViewString(url);
 };
       })();
 </script>
